@@ -1,0 +1,40 @@
+{
+  "name": "ai-trip-planner",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:all": "concurrently \"vite\" \"npm:dev:server\"",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start:server": "node server.js",
+    "start": "node server.js",
+    "dev:server": "nodemon server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2",
+    "firebase": "^12.5.0",
+    "http-proxy-middleware": "^2.0.6",
+    "mongodb": "^5.7.0",
+    "mongoose": "^8.19.4",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@vitejs/plugin-react": "^4.2.0",
+    "autoprefixer": "^10.4.16",
+    "concurrently": "^8.2.0",
+    "cross-env": "^7.0.3",
+    "nodemon": "^3.1.11",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.3.6",
+    "typescript": "^5.3.3",
+    "vite": "^7.2.2"
+  }
+}

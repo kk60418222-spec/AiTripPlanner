@@ -1,0 +1,5 @@
+{
+  "name": "AI Trip Planner1",
+  "description": "An intelligent trip planner that generates detailed itineraries based on your destination, duration, budget, and travel style. Get recommendations for hotels, transport, activities, and more, all powered by AI.",
+  "requestFramePermissions": []
+}
